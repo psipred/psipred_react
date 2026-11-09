@@ -556,7 +556,7 @@ export class PsipredSite extends React.Component{
     let suspend_message = null;
     let warning_message = null;
     //suspend_message = "Due to a server outage the site can no longer take new requests. We expect service to return to normal in the next 48 hours";
-    warning_message = "The server is now functional again. If you experience any issues in the next 5 days please email psipred-help@cs.ucl.ac.uk";
+    warning_message = "Our server is now running at reduced capacity due to a server failure. Please expect longer processing times. If you experience any issues in the next 5 days please email psipred-help@cs.ucl.ac.uk";
 
     this.state = {
       suspension_message: suspend_message,
